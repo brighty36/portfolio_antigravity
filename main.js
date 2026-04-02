@@ -49,7 +49,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         <div class="project-date">${dateStr}</div>
         <h3 class="project-title">${project.title}</h3>
         <p class="project-desc">${cleanDesc}</p>
-        <a href="#" class="btn-secondary">Read More</a>
+        <a href="/project.html?id=${project.id}" class="btn-secondary">Read More</a>
       `;
       
       projectGrid.appendChild(card);

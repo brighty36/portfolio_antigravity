@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project Details | James Bright</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <style>
+    .project-detail-img {
+      width: 100%;
+      max-height: 400px;
+      object-fit: cover;
+      border-radius: 12px;
+      margin-bottom: 2rem;
+    }
+    .project-content img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+      margin: 1rem 0;
+    }
+  </style>
+</head>
+<body>
+  
+  <nav class="navbar">
+    <a href="/" class="logo" style="text-decoration:none;">James Bright</a>
+    <ul class="nav-links">
+      <li><a href="/index.html#projects">Work</a></li>
+      <li><a href="/cv.html">CV</a></li>
+      <li><a href="/index.html#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main class="projects-section">
+    <div class="container project-card" style="max-width: 900px; padding: 3rem;">
+      <div id="project-container">
+        <!-- Content injected here via project.js -->
+        <p>Loading project details...</p>
+      </div>
+    </div>
+  </main>
+
+  <script type="module" src="./project.js"></script>
+</body>
+</html>
